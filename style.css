@@ -270,3 +270,9 @@ body::before {
 .empty-state .empty-subtext { font-size: 12px; font-weight: 400; color: var(--text-muted); }
 
 .hidden { display: none !important; }
+
+[hidden],.score-text:empty,#widget-container [role=status]:empty{display:none!important}
+#widget-container [role=status]{margin:0;text-align:center}
+.enter{animation:v-drop .24s ease-out var(--delay,0ms) backwards}
+@keyframes v-drop{from{opacity:0;transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){.enter,body::before{animation:none}}
